@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rebanawa10-lab.github.io/portfolio/sitemap.xml
-
+Sitemap: https://raulbanawa.pages.dev/sitemap.xml
